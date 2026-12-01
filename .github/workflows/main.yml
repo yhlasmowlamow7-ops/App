@@ -16,6 +16,7 @@ jobs:
           gradle-version: 8.7
       - name: Build
         run: |
+          unzip -q CalcVault.zip
           D=$(dirname "$(find . -name settings.gradle.kts | head -1)")
           cd "$D"
           gradle assembleDebug --no-daemon
